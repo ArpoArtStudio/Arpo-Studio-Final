@@ -184,7 +184,7 @@ export function MaxPainModal({
         {/* Feature descriptions */}
         <div className={`mb-4 text-xs ${isDark ? "text-gray-400" : "text-gray-600"} space-y-1`}>
           <div className="flex items-center space-x-2">
-            <span className="text-blue-500">⚡</span>
+            <span className="text-yellow-500">⚡</span>
             <span>Automatically places 1% counter-bids instantly</span>
           </div>
           <div className="flex items-center space-x-2">

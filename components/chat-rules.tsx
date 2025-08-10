@@ -107,14 +107,14 @@ export default function ChatRules({ onClose, isDark }: ChatRulesProps) {
           </Card>
 
           {/* Contact */}
-          <Card className={`${isDark ? "bg-blue-900 border-blue-600" : "bg-blue-50 border-blue-400"} border-2`}>
+          <Card className={`${isDark ? "bg-gray-900 border-gray-600" : "bg-gray-50 border-gray-400"} border-2`}>
             <CardHeader className="pb-3">
-              <CardTitle className="flex items-center space-x-2 text-blue-800 dark:text-blue-200">
+              <CardTitle className="flex items-center space-x-2 text-gray-800 dark:text-gray-200">
                 <Mail className="h-5 w-5" />
                 <span>Need Help?</span>
               </CardTitle>
             </CardHeader>
-            <CardContent className="text-blue-700 dark:text-blue-300 text-sm space-y-2">
+            <CardContent className="text-gray-700 dark:text-gray-300 text-sm space-y-2">
               <p>Report violations or contact moderators:</p>
               <p className="font-mono">ArpoStudio@proton.me</p>
               <p className="text-xs opacity-75">All messages are monitored for compliance</p>

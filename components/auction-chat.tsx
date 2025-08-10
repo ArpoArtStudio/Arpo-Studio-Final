@@ -64,7 +64,7 @@ export default function AuctionChat({ displayName, connectedWallet, onClose, isD
     if (bidCount >= 30) return { badge: "Pro Bidder", color: "bg-yellow-500", level: "L4" }
     if (bidCount >= 20) return { badge: "Active Bidder", color: "bg-orange-500", level: "L3" }
     if (bidCount >= 10) return { badge: "Eager Bidder", color: "bg-lime-500", level: "L2" }
-    return { badge: "New Bidder", color: "bg-blue-400", level: "L1" }
+    return { badge: "New Bidder", color: "bg-gray-400", level: "L1" }
   }
 
   const userBadgeInfo = getUserBadge(userBidCount)

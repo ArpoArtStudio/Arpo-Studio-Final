@@ -37,8 +37,8 @@ export default function TierSystem({ onClose, isDark, userBidCount /*, userAddre
       displayName: "New Bidder",
       minBids: 0,
       maxBids: 9,
-      color: "text-blue-600 dark:text-blue-400",
-      bgColor: "bg-blue-50 dark:bg-blue-900/20 border-blue-200 dark:border-blue-800",
+      color: "text-gray-600 dark:text-gray-400",
+      bgColor: "bg-gray-50 dark:bg-gray-900/20 border-gray-200 dark:border-gray-800",
       icon: <Target className="h-5 w-5" />,
       perks: [
         "Access to global chat",
@@ -46,7 +46,7 @@ export default function TierSystem({ onClose, isDark, userBidCount /*, userAddre
         "Auction reminders",
         "Standard support"
       ],
-      description: "Welcome to ARPO Studio! Your username appears in blue in chat. Start bidding to unlock more features."
+      description: "Welcome to ARPO Studio! Your username appears in grey in chat. Start bidding to unlock more features."
     },
     {
       level: 2,

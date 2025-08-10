@@ -103,7 +103,7 @@ export default function AllSoldPage({ onClose, isDark, connectedWallet }: AllSol
       </div>
 
       {/* Sort Controls */}
-      <div className={`border-b ${isDark ? "border-white" : "border-black"} p-3 sm:p-4 sticky top-[85px] z-30 ${isDark ? "bg-[#000000]" : "bg-white"}`}>
+      <div className={`border-b ${isDark ? "border-white" : "border-black"} p-3 sm:p-4 sticky top-[85px] z-40 ${isDark ? "bg-[#000000]" : "bg-white"}`}>
         <div className="max-w-7xl mx-auto">
           <div className="flex flex-col sm:flex-row items-start sm:items-center gap-3 sm:gap-4">
             <div className="flex items-center gap-2 sm:gap-3 relative">
@@ -114,11 +114,11 @@ export default function AllSoldPage({ onClose, isDark, connectedWallet }: AllSol
               <select 
                 value={sortBy} 
                 onChange={(e) => setSortBy(e.target.value as SortOption)}
-                className={`w-40 sm:w-48 p-2 border rounded ${
+                className={`w-40 sm:w-48 p-2 border rounded relative z-50 ${
                   isDark 
-                    ? "bg-[#000000] border-white text-white" 
-                    : "bg-white border-black text-black"
-                }`}
+                    ? "bg-[#000000] border-white text-white focus:outline-none focus:ring-2 focus:ring-white" 
+                    : "bg-white border-black text-black focus:outline-none focus:ring-2 focus:ring-black"
+                } hover:${isDark ? "bg-gray-900" : "bg-gray-50"}`}
               >
                 <option value="price-high">Price High-Low</option>
                 <option value="price-low">Price Low-High</option>

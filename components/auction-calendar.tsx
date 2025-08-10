@@ -92,7 +92,7 @@ export default function AuctionCalendar({ onClose, isDark }: AuctionCalendarProp
 
     // Day headers
     const dayHeaders = dayNames.map((day) => (
-      <div key={day} className={`p-2 text-center text-xs sm:text-sm font-semibold ${isDark ? "text-gray-400" : "text-gray-600"} border-r border-b ${isDark ? "border-gray-700" : "border-gray-200"} last:border-r-0`}>
+      <div key={day} className={`p-2 text-center text-xs sm:text-sm font-semibold ${isDark ? "text-white" : "text-black"} border-r border-b ${isDark ? "border-white" : "border-black"} last:border-r-0`}>
         {day}
       </div>
     ))
@@ -100,7 +100,7 @@ export default function AuctionCalendar({ onClose, isDark }: AuctionCalendarProp
     // Empty cells for days before month starts
     for (let i = 0; i < firstDay; i++) {
       days.push(
-        <div key={`empty-${i}`} className={`p-1 sm:p-2 min-h-[60px] sm:min-h-[80px] border-r border-b ${isDark ? "border-gray-700" : "border-gray-200"} last:border-r-0`}></div>
+        <div key={`empty-${i}`} className={`p-1 sm:p-2 min-h-[60px] sm:min-h-[80px] border-r border-b ${isDark ? "border-white" : "border-black"} last:border-r-0`}></div>
       )
     }
 
@@ -116,8 +116,8 @@ export default function AuctionCalendar({ onClose, isDark }: AuctionCalendarProp
           key={day}
           className={`p-1 sm:p-2 min-h-[60px] sm:min-h-[80px] border-r border-b cursor-pointer transition-colors relative group ${
             isDark 
-              ? "border-gray-700 hover:bg-white" 
-              : "border-gray-200 hover:bg-black"
+              ? "border-white hover:bg-white" 
+              : "border-black hover:bg-black"
           } ${isToday ? (isDark ? "bg-gray-800" : "bg-gray-100") : ""} ${
             isSelected ? (isDark ? "bg-gray-700" : "bg-gray-200") : ""
           } last:border-r-0`}
@@ -134,12 +134,12 @@ export default function AuctionCalendar({ onClose, isDark }: AuctionCalendarProp
             {events.slice(0, 1).map((event) => (
               <div key={event.id} className="event-group">
                 <div
-                  className={`text-[10px] sm:text-xs p-1 rounded leading-tight cursor-pointer overflow-hidden ${
+                  className={`text-[10px] sm:text-xs p-1 rounded leading-tight cursor-pointer overflow-hidden transition-colors ${
                     event.status === "live"
-                      ? "bg-green-500 text-white"
+                      ? "bg-green-500 text-white hover:bg-green-600"
                       : event.status === "upcoming"
                         ? `${isDark ? "bg-white text-black hover:bg-gray-200" : "bg-black text-white hover:bg-gray-800"}`
-                        : "bg-gray-500 text-white"
+                        : `${isDark ? "bg-white text-black hover:bg-gray-200" : "bg-black text-white hover:bg-gray-800"}`
                   }`}
                   title={event.title}
                   onClick={(e) => {
@@ -160,7 +160,7 @@ export default function AuctionCalendar({ onClose, isDark }: AuctionCalendarProp
             ))}
             {events.length > 1 && (
               <div className={`text-[10px] sm:text-xs transition-colors ${
-                isDark ? "text-gray-400 group-hover:text-gray-600" : "text-gray-600 group-hover:text-gray-400"
+                isDark ? "text-white group-hover:text-black" : "text-black group-hover:text-white"
               }`}>
                 +{events.length - 1} more
               </div>
@@ -171,7 +171,7 @@ export default function AuctionCalendar({ onClose, isDark }: AuctionCalendarProp
     }
 
     return (
-      <div className="border border-gray-300 dark:border-gray-600 rounded-lg overflow-hidden">
+      <div className={`border rounded-lg overflow-hidden ${isDark ? "border-white" : "border-black"}`}>
         <div className="grid grid-cols-7">{dayHeaders}</div>
         <div className="grid grid-cols-7">{days}</div>
       </div>
@@ -197,8 +197,8 @@ export default function AuctionCalendar({ onClose, isDark }: AuctionCalendarProp
           return (
             <div key={index} className={`p-3 sm:p-4 border rounded-lg transition-colors group ${
               isDark 
-                ? "border-gray-600 hover:bg-white hover:border-black" 
-                : "border-gray-300 hover:bg-black hover:border-white"
+                ? "border-white hover:bg-white hover:border-white" 
+                : "border-black hover:bg-black hover:border-black"
             } ${isToday ? (isDark ? "bg-gray-800" : "bg-gray-100") : ""}`}>
               <div className={`text-sm font-semibold mb-2 transition-colors ${
                 isDark ? "text-white group-hover:text-black" : "text-black group-hover:text-white"
@@ -209,12 +209,12 @@ export default function AuctionCalendar({ onClose, isDark }: AuctionCalendarProp
                 {events.slice(0, 3).map((event) => (
                   <div key={event.id} className="event-item-group">
                     <div
-                      className={`text-xs p-1 sm:p-2 rounded cursor-pointer overflow-hidden ${
+                      className={`text-xs p-1 sm:p-2 rounded cursor-pointer overflow-hidden transition-colors ${
                         event.status === "live"
-                          ? "bg-green-500 text-white"
+                          ? "bg-green-500 text-white hover:bg-green-600"
                           : event.status === "upcoming"
                             ? `${isDark ? "bg-white text-black hover:bg-gray-200" : "bg-black text-white hover:bg-gray-800"}`
-                            : "bg-gray-500 text-white"
+                            : `${isDark ? "bg-white text-black hover:bg-gray-200" : "bg-black text-white hover:bg-gray-800"}`
                       }`}
                       onClick={() => {
                         if (event.status === "upcoming" && 'startTime' in event) {
@@ -241,7 +241,7 @@ export default function AuctionCalendar({ onClose, isDark }: AuctionCalendarProp
                 ))}
                 {events.length > 3 && (
                   <div className={`text-xs transition-colors ${
-                    isDark ? "text-gray-400 group-hover:text-gray-600" : "text-gray-600 group-hover:text-gray-400"
+                    isDark ? "text-white group-hover:text-black" : "text-black group-hover:text-white"
                   }`}>+{events.length - 3} more</div>
                 )}
               </div>
@@ -266,8 +266,8 @@ export default function AuctionCalendar({ onClose, isDark }: AuctionCalendarProp
           key={month}
           className={`p-3 sm:p-4 border rounded-lg cursor-pointer transition-colors group ${
             isDark 
-              ? "border-gray-600 hover:bg-white hover:border-black" 
-              : "border-gray-300 hover:bg-black hover:border-white"
+              ? "border-white hover:bg-white hover:border-white" 
+              : "border-black hover:bg-black hover:border-black"
           }`}
           onClick={() => {
             setCurrentDate(monthDate)
@@ -280,23 +280,23 @@ export default function AuctionCalendar({ onClose, isDark }: AuctionCalendarProp
             {monthDate.toLocaleDateString("en-US", { month: "long" })}
           </div>
           <div className={`text-sm transition-colors ${
-            isDark ? "text-gray-400 group-hover:text-gray-600" : "text-gray-600 group-hover:text-gray-400"
+            isDark ? "text-white group-hover:text-black" : "text-black group-hover:text-white"
           }`}>
             {monthEvents.length} auction{monthEvents.length !== 1 ? "s" : ""}
           </div>
           {monthEvents.length > 0 && (
             <div className="mt-2 space-y-1">
               {monthEvents.slice(0, 2).map((event) => (
-                <div key={event.id} className={`text-xs p-1 rounded overflow-hidden ${
+                <div key={event.id} className={`text-xs p-1 rounded overflow-hidden transition-colors ${
                   event.status === "live" ? "bg-green-500 text-white" :
-                  event.status === "upcoming" ? `${isDark ? "bg-white text-black" : "bg-black text-white"}` : "bg-gray-500 text-white"
+                  event.status === "upcoming" ? `${isDark ? "bg-white text-black" : "bg-black text-white"}` : `${isDark ? "bg-white text-black" : "bg-black text-white"}`
                 }`}>
                   <span className="truncate block">{event.title}</span>
                 </div>
               ))}
               {monthEvents.length > 2 && (
                 <div className={`text-xs transition-colors ${
-                  isDark ? "text-gray-400 group-hover:text-gray-600" : "text-gray-600 group-hover:text-gray-400"
+                  isDark ? "text-white group-hover:text-black" : "text-black group-hover:text-white"
                 }`}>
                   +{monthEvents.length - 2} more
                 </div>
