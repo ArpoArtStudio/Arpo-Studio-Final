@@ -1,0 +1,192 @@
+
+> my-v0-project@0.1.0 lint
+> next lint
+
+
+./app/admin-panel.tsx
+43:3  Warning: 'isDark' is defined but never used.  @typescript-eslint/no-unused-vars
+222:9  Error: 'proposedEnd' is never reassigned. Use 'const' instead.  prefer-const
+279:9  Error: 'endDateTime' is never reassigned. Use 'const' instead.  prefer-const
+357:9  Warning: 'addCommonBlockedWords' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+376:9  Warning: 'clearAllBlockedWords' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+1153:27  Error: 'proposedEnd' is never reassigned. Use 'const' instead.  prefer-const
+1184:52  Error: `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`.  react/no-unescaped-entities
+1184:68  Error: `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`.  react/no-unescaped-entities
+
+./app/page.tsx
+34:80  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+98:6  Warning: React Hook useEffect has missing dependencies: 'auctionState.currentBid', 'auctionState.highestBidder', 'completeAuction', and 'connectedWallet'. Either include them or remove the dependency array. You can also replace multiple useState variables with useReducer if 'setTimeLeft' needs the current value of 'connectedWallet'.  react-hooks/exhaustive-deps
+313:39  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+485:17  Warning: Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+603:26  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+629:18  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+640:19  Warning: Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+./app/page_broken.tsx
+33:80  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+96:6  Warning: React Hook useEffect has missing dependencies: 'auctionState.currentBid', 'auctionState.highestBidder', and 'connectedWallet'. Either include them or remove the dependency array. You can also replace multiple useState variables with useReducer if 'setTimeLeft' needs the current value of 'connectedWallet'.  react-hooks/exhaustive-deps
+268:39  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+421:17  Warning: Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+583:59  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+584:52  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+609:18  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+620:19  Warning: Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+./app/page_fixed.tsx
+33:80  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+97:6  Warning: React Hook useEffect has missing dependencies: 'auctionState.currentBid', 'auctionState.highestBidder', 'completeAuction', and 'connectedWallet'. Either include them or remove the dependency array. You can also replace multiple useState variables with useReducer if 'setTimeLeft' needs the current value of 'connectedWallet'.  react-hooks/exhaustive-deps
+311:39  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+473:17  Warning: Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+577:26  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+603:18  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+614:19  Warning: Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+./components/auction-calendar-fixed.tsx
+13:33  Warning: 'AuctionEvent' is defined but never used.  @typescript-eslint/no-unused-vars
+
+./components/auction-calendar.tsx
+25:9  Warning: 'isChatPinned' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+
+./components/auction-chat-backup.tsx
+45:10  Warning: 'userRestrictions' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+45:28  Warning: 'setUserRestrictions' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+
+./components/auction-chat-with-banner-fixed.tsx
+45:10  Warning: 'userRestrictions' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+45:28  Warning: 'setUserRestrictions' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+
+./components/auction-chat.tsx
+9:49  Warning: 'MessageCircle' is defined but never used.  @typescript-eslint/no-unused-vars
+9:64  Warning: 'PinOff' is defined but never used.  @typescript-eslint/no-unused-vars
+45:10  Warning: 'userRestrictions' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+45:28  Warning: 'setUserRestrictions' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+
+./components/auction-completion-modal.tsx
+11:8  Error: Parsing error: '}' expected.
+
+./components/bidding/auction-stats.tsx
+39:3  Warning: 'isDark' is defined but never used.  @typescript-eslint/no-unused-vars
+228:40  Warning: 'isDark' is defined but never used.  @typescript-eslint/no-unused-vars
+
+./components/bidding/bid-pool-manager.tsx
+3:20  Warning: 'useEffect' is defined but never used.  @typescript-eslint/no-unused-vars
+59:14  Warning: 'error' is defined but never used.  @typescript-eslint/no-unused-vars
+75:14  Warning: 'error' is defined but never used.  @typescript-eslint/no-unused-vars
+113:21  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+256:47  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+
+./components/bidding/bidding-engine.tsx
+157:14  Warning: 'error' is defined but never used.  @typescript-eslint/no-unused-vars
+192:14  Warning: 'error' is defined but never used.  @typescript-eslint/no-unused-vars
+
+./components/bidding/max-pain-controller.tsx
+6:10  Warning: 'Badge' is defined but never used.  @typescript-eslint/no-unused-vars
+66:14  Warning: 'error' is defined but never used.  @typescript-eslint/no-unused-vars
+83:14  Warning: 'error' is defined but never used.  @typescript-eslint/no-unused-vars
+
+./components/categories-page.tsx
+240:21  Warning: Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+./components/contact-page.tsx
+24:9  Warning: 'isChatPinned' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+
+./components/ethereum-fix.tsx
+22:38  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./components/max-pain-modal.tsx
+20:3  Warning: 'onClose' is defined but never used.  @typescript-eslint/no-unused-vars
+
+./components/sold-recent-page.tsx
+31:9  Warning: 'isChatPinned' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+33:10  Warning: 'selectedNFT' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+33:23  Warning: 'setSelectedNFT' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+188:19  Warning: Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+./components/team-page.tsx
+16:9  Warning: 'isChatPinned' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+90:17  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+103:19  Warning: Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+165:19  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+166:35  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+166:101  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+
+./components/terms-hey-look.tsx
+34:50  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+42:24  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+49:107  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+52:21  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+54:33  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+65:123  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+65:137  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+75:53  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+76:84  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+83:124  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+86:21  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+90:48  Error: `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`.  react/no-unescaped-entities
+90:55  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+90:69  Error: `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`.  react/no-unescaped-entities
+90:95  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+93:49  Error: `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`.  react/no-unescaped-entities
+93:69  Error: `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`.  react/no-unescaped-entities
+93:93  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+97:24  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+97:44  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+97:97  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+107:24  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+111:88  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+114:40  Error: `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`.  react/no-unescaped-entities
+114:60  Error: `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`.  react/no-unescaped-entities
+121:123  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+124:79  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+130:26  Error: `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`.  react/no-unescaped-entities
+130:46  Error: `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`.  react/no-unescaped-entities
+130:58  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+133:35  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+134:33  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+134:48  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+134:77  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+142:106  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+145:21  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+149:52  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+149:72  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+159:27  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+165:80  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+169:27  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+169:55  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+179:59  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+180:21  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+180:94  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+181:32  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+184:83  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+185:30  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+196:44  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+199:21  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+199:57  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+208:84  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+
+./components/terms-professional.tsx
+42:47  Error: `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`.  react/no-unescaped-entities
+42:53  Error: `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`.  react/no-unescaped-entities
+43:78  Error: `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`.  react/no-unescaped-entities
+43:87  Error: `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`.  react/no-unescaped-entities
+
+./components/tier-system.tsx
+3:20  Warning: 'useEffect' is defined but never used.  @typescript-eslint/no-unused-vars
+30:69  Warning: 'userAddress' is defined but never used.  @typescript-eslint/no-unused-vars
+
+./components/ui/chart.tsx
+72:7  Warning: '_' is defined but never used.  @typescript-eslint/no-unused-vars
+
+./components/ui/input.tsx
+5:18  Error: An interface declaring no members is equivalent to its supertype.  @typescript-eslint/no-empty-object-type
+
+./components/ui/use-toast.ts
+21:7  Warning: 'actionTypes' is assigned a value but only used as a type.  @typescript-eslint/no-unused-vars
+
+./components/why-page.tsx
+16:9  Warning: 'isChatPinned' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+86:33  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+86:82  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+129:48  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+
+info  - Need to disable some ESLint rules? Learn more here: https://nextjs.org/docs/app/api-reference/config/eslint#disabling-rules
